@@ -1,8 +1,8 @@
 jupyter-book
-jupytext>=0.16
+jupytext>=1.19.1
 nbconvert
-matplotlib>=3.4.0
-niceplots>=2.0.0
+matplotlib>=3.10.8
+niceplots>=2.6.2
 numpy
 jaxlib
 jax[cpu]
